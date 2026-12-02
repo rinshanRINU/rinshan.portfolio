@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Basics -->
+  <title>All Works — Rinshan | Multimedia Specialist &amp; Motion Designer</title>
+  <meta name="description" content="Complete archive of commercial video editing, 3D kinetic motion graphics, AI video workflows, and brand identity projects by Rinshan." />
+  <meta name="keywords" content="Rinshan, Portfolio, Works, Video Editing, Motion Graphics, AI Video, Commercials, Reels, After Effects, Premiere Pro" />
+  <meta name="author" content="Rinshan" />
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rinshan.com/works.html" />
+  <meta property="og:title" content="All Works — Rinshan | Multimedia Specialist" />
+  <meta property="og:description" content="Explore commercial video editing, motion design, 9:16 vertical reels, and brand identity projects." />
+  <meta property="og:image" content="images/project-1.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <!-- Typography: Space Grotesk, Geist, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ff4d1f",
+            "primary-container": "#ff562c",
+            "primary-dim": "#ffb4a2",
+            "secondary": "#eeeeee",
+            "secondary-muted": "#c6c6c7",
+            "surface-void": "#0a0a0a",
+            "surface-lowest": "#0e0e0e",
+            "surface-base": "#131313",
+            "surface-low": "#1c1b1b",
+            "surface-card": "#181818",
+            "surface-container": "#201f1f",
+            "surface-high": "#2a2a2a",
+            "surface-highest": "#353534"
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive-fixes.css" />
+
+  <!-- Portfolio Works Data Store -->
+  <script src="works.js"></script>
+</head>
+
+<body>
+  <!-- 00. SCROLL PROGRESS BAR -->
+  <div id="scroll-progress" class="scroll-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- 01. CUSTOM CINEMATIC CURSOR -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"><span>VIEW</span></div>
+
+  <!-- 02. SHORT PRELOADER SLATE -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-header">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        <span class="technical-code text-white">ARCHIVE_INDEX // ACCESS_STAGE</span>
+      </div>
+      <span class="technical-code text-white">PRORES &amp; 9:16 REELS</span>
+    </div>
+
+    <div class="preloader-center">
+      <div class="label-caps text-primary tracking-widest mb-2">RINSHAN // ARCHIVE REEL</div>
+      <div id="preloader-counter" class="preloader-counter">0%</div>
+      <div class="preloader-bar-track">
+        <div id="preloader-bar-fill" class="preloader-bar-fill"></div>
+      </div>
+    </div>
+
+    <div class="preloader-footer">
+      <span class="technical-code">RINSHAN • MULTIMEDIA SPECIALIST</span>
+      <span class="technical-code">FETCHING ARCHIVE METADATA...</span>
+    </div>
+  </div>
+
+  <!-- 03. SITE HEADER & NAVIGATION -->
+  <header id="site-header" class="site-header">
+    <div class="header-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="header-brand" aria-label="Rinshan Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none" class="h-8 w-auto">
+          <path d="M12 10H28C34.6274 10 40 15.3726 40 22C40 28.6274 34.6274 34 28 34H20V38H12V10ZM20 26H28C30.2091 26 32 24.2091 32 22C32 19.7909 30.2091 18 28 18H20V26Z" fill="#FFFFFF"/>
+          <path d="M28 26L38 38H48L37 25C43 23 46 18 45 12" stroke="#FF4D1F" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="48" cy="14" r="3" fill="#FF4D1F"/>
+          <text x="62" y="27" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#FFFFFF">RINSHAN</text>
+          <text x="63" y="39" font-family="'JetBrains Mono', monospace" font-size="7" font-weight="600" letter-spacing="2.5" fill="#FF4D1F">MULTIMEDIA SPECIALIST</text>
+        </svg>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html#work" class="nav-link">Selected Work</a>
+        <a href="works.html" class="nav-link text-primary font-semibold">All Works</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#timeline" class="nav-link">Timeline</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Status & CTA -->
+      <div class="flex items-center gap-4">
+        <div class="header-status-badge hidden xl:flex">
+          <span class="status-dot-pulse"></span>
+          <span class="technical-code text-secondary-muted">Kerala, India • Open to UAE</span>
+        </div>
+
+        <div class="magnetic-wrap hidden sm:inline-block">
+          <a href="index.html#contact" class="btn-primary">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="nav-mobile-toggle" class="nav-mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <div>
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-list">
+      <a href="index.html" class="mobile-nav-item">00 // Home</a>
+      <a href="works.html" class="mobile-nav-item text-primary font-bold">01 // All Works</a>
+      <a href="index.html#services" class="mobile-nav-item">02 // Services</a>
+      <a href="index.html#timeline" class="mobile-nav-item">03 // Timeline</a>
+      <a href="index.html#about" class="mobile-nav-item">04 // About</a>
+      <a href="index.html#contact" class="mobile-nav-item">05 // Contact</a>
+    </div>
+
+    <div class="flex flex-col gap-4 pt-6 border-t border-hairline">
+      <div class="technical-code text-secondary-muted">KERALA, INDIA • OPEN TO WORK IN UAE</div>
+      <a href="index.html#contact" class="btn-primary w-full text-center">Transmit Inquiry</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="pt-24 md:pt-32">
+    <!-- =====================================================================
+         ARCHIVE HEADER & FILTER TABS
+         ===================================================================== -->
+    <section class="section-pad pb-6">
+      <div class="section-container">
+        <!-- Breadcrumb / Meta Header -->
+        <div class="flex items-center gap-2 mb-3">
+          <a href="index.html" class="technical-code text-secondary-muted hover:text-primary transition-colors">HOME</a>
+          <span class="text-surface-highest">/</span>
+          <span class="technical-code text-primary">ALL WORKS</span>
+          <span class="text-surface-highest">/</span>
+          <span id="works-count-label" class="technical-code text-secondary-muted">8 PROJECTS CATALOGUED</span>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-hairline">
+          <div>
+            <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight text-secondary">
+              Production Archive
+            </h1>
+            <p class="font-body text-secondary-muted text-base max-w-2xl mt-3">
+              Comprehensive index of commercial films, 3D kinetic animations, documentary edits, 9:16 vertical reels, and brand visual identities crafted by Rinshan.
+            </p>
+          </div>
+
+          <!-- Live Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Portfolio Category Filter">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+            <button class="filter-btn" data-filter="motion" role="tab" aria-selected="false">Motion Graphics</button>
+            <button class="filter-btn" data-filter="editing" role="tab" aria-selected="false">Video Editing</button>
+            <button class="filter-btn" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+            <button class="filter-btn" data-filter="brand" role="tab" aria-selected="false">Brand Identity</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ALL WORKS DYNAMIC BENTO GRID CONTAINER
+         Populated directly from works.js on page load
+         ===================================================================== -->
+    <section class="section-pad pt-2 pb-24">
+      <div class="section-container">
+        <div id="all-works-grid" class="projects-grid">
+          <!-- Dynamically populated by main.js from portfolioWorks array -->
+        </div>
+
+        <!-- Empty Filter State (Hidden by default) -->
+        <div id="no-works-msg" class="hidden text-center py-20">
+          <span class="material-symbols-outlined text-4xl text-primary mb-2">search_off</span>
+          <h3 class="font-display text-xl uppercase font-bold text-secondary">No Projects In This Category</h3>
+          <p class="text-secondary-muted text-sm mt-1">Select "All Works" to reset the catalogue view.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUAL CLOCKS SUB-BAR -->
+    <div class="w-full py-4 border-t border-b border-hairline bg-surface-lowest">
+      <div class="max-w-[1600px] mx-auto px-4 md:px-16 flex flex-col sm:flex-row items-center justify-between gap-4 technical-code text-secondary-muted">
+        <div class="flex items-center gap-6">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+            <span>KERALA (IST): <strong id="kochi-clock" class="text-secondary font-mono">00:00:00</strong></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            <span>DUBAI (GST): <strong id="dubai-clock" class="text-secondary font-mono">00:00:00</strong></span>
+          </div>
+        </div>
+
+        <button type="button" class="flex items-center gap-1 text-secondary-muted hover:text-primary transition-colors label-caps" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+          <span>Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Site Footer -->
+    <footer class="w-full py-10 bg-surface-void">
+      <div class="max-w-[1600px] mx-auto px-4 md:px-16 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-display text-xl font-bold tracking-tight text-secondary">RINSHAN</span>
+          <span class="technical-code text-secondary-muted">© 2025 ALL RIGHTS RESERVED</span>
+        </div>
+
+        <div class="technical-code text-secondary-muted flex items-center gap-6">
+          <span>MULTIMEDIA SPECIALIST</span>
+          <span>VIDEO • MOTION • 3D • AI</span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="index.html" class="label-caps text-secondary-muted hover:text-primary transition-colors">Home</a>
+          <a href="index.html#contact" class="label-caps text-secondary-muted hover:text-primary transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       VIDEO LIGHTBOX MODAL (HTML5 PLAYER & YOUTUBE NOCOOKIE EMBED)
+       ===================================================================== -->
+  <div id="video-modal" class="video-modal" role="dialog" aria-modal="true" aria-label="Video Lightbox Player">
+    <div id="video-modal-inner" class="video-modal-inner">
+      <button id="video-modal-close" class="video-modal-close" type="button" aria-label="Close video player">
+        <span>CLOSE [ESC]</span>
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+
+      <!-- HTML5 Video Player Container -->
+      <div id="html5-player-container" class="custom-html5-player is-paused">
+        <video id="lightbox-video" class="html5-video-el" playsinline preload="none"></video>
+
+        <!-- Big Center Play Button Overlay -->
+        <div id="video-center-play" class="video-center-play-trigger">
+          <div class="center-play-btn">
+            <span class="material-symbols-outlined text-[36px] ml-1">play_arrow</span>
+          </div>
+        </div>
+
+        <!-- Custom Orange Video Controls Bar -->
+        <div class="custom-video-controls">
+          <!-- Progress Scrubber Bar -->
+          <div id="video-scrubber" class="video-progress-scrubber" role="slider" aria-label="Timeline Scrubber">
+            <div id="video-buffered" class="video-progress-buffered"></div>
+            <div id="video-progress-fill" class="video-progress-filled"></div>
+          </div>
+
+          <!-- Bottom Control Buttons Row -->
+          <div class="video-controls-row">
+            <div class="video-controls-left">
+              <button id="video-play-btn" type="button" class="video-ctrl-btn" aria-label="Play/Pause">
+                <span class="material-symbols-outlined text-[22px]">play_arrow</span>
+              </button>
+              <div class="video-time-indicator">
+                <span id="video-curr-time" class="current">00:00</span>
+                <span>/</span>
+                <span id="video-dur-time">00:00</span>
+              </div>
+            </div>
+
+            <div class="video-controls-right">
+              <button id="video-mute-btn" type="button" class="video-ctrl-btn" aria-label="Mute/Unmute">
+                <span class="material-symbols-outlined text-[20px]">volume_up</span>
+              </button>
+              <button id="video-fullscreen-btn" type="button" class="video-ctrl-btn" aria-label="Fullscreen">
+                <span class="material-symbols-outlined text-[20px]">fullscreen</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- YouTube NoCookie Fallback Iframe -->
+      <iframe id="video-modal-frame" class="video-modal-frame hidden" src="" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+      <!-- High-res Lightbox Artwork Display (for image works) -->
+      <img id="lightbox-image" class="lightbox-image hidden" alt="Expanded project artwork" />
+    </div>
+  </div>
+
+  <!-- GSAP, ScrollTrigger & Lenis Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- Main Application Script -->
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <path d="M12 10H28C34.6274 10 40 15.3726 40 22C40 28.6274 34.6274 34 28 34H20V38H12V10ZM20 26H28C30.2091 26 32 24.2091 32 22C32 19.7909 30.2091 18 28 18H20V26Z" fill="#FFFFFF"/>
+  <path d="M28 26L38 38H48L37 25C43 23 46 18 45 12" stroke="#FF4D1F" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="14" r="3" fill="#FF4D1F"/>
+  <text x="60" y="27" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" letter-spacing="2.5" fill="#FFFFFF">RINSHAN</text>
+  <text x="61" y="38" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="600" letter-spacing="1.8" fill="#888888">MULTIMEDIA SPECIALIST</text>
+</svg>

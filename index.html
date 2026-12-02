@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Basics -->
+  <title>Rinshan — Multimedia Specialist | Video Editor &amp; Motion Designer</title>
+  <meta name="description" content="Portfolio of Rinshan — Multimedia Specialist with 3+ years of experience in video editing, motion graphics, graphic design, AI video generation, videography, and web development. Open to opportunities in the UAE." />
+  <meta name="keywords" content="Rinshan, Multimedia Specialist, Video Editor, Motion Designer, Graphic Designer, AI Video, Videography, Premiere Pro, After Effects, Kerala, UAE, Dubai, Abu Dhabi" />
+  <meta name="author" content="Rinshan" />
+  
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rinshan.com/" />
+  <meta property="og:title" content="Rinshan — Multimedia Specialist | Video Editor &amp; Motion Designer" />
+  <meta property="og:description" content="I make motion that moves people. Video editing, motion graphics, AI video workflows, and visual design." />
+  <meta property="og:image" content="images/project-1.jpg" />
+  <meta property="og:site_name" content="Rinshan Portfolio" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rinshan — Multimedia Specialist | Video Editor &amp; Motion Designer" />
+  <meta name="twitter:description" content="I make motion that moves people. Video editing, motion graphics, AI video generation, and videography." />
+  <meta name="twitter:image" content="images/project-1.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <!-- Typography: Space Grotesk (Titles), Geist (Body), JetBrains Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS for utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ff4d1f",
+            "primary-container": "#ff562c",
+            "primary-dim": "#ffb4a2",
+            "secondary": "#eeeeee",
+            "secondary-muted": "#c6c6c7",
+            "surface-void": "#0a0a0a",
+            "surface-lowest": "#0e0e0e",
+            "surface-base": "#131313",
+            "surface-low": "#1c1b1b",
+            "surface-card": "#181818",
+            "surface-container": "#201f1f",
+            "surface-high": "#2a2a2a",
+            "surface-highest": "#353534"
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive-fixes.css" />
+
+  <!-- Portfolio Works Data Store -->
+  <script src="works.js"></script>
+</head>
+
+<body>
+  <!-- 00. SCROLL PROGRESS BAR -->
+  <div id="scroll-progress" class="scroll-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- 01. CUSTOM CINEMATIC CURSOR -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"><span>VIEW</span></div>
+
+  <!-- 02. SHORT PRELOADER SLATE -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-header">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        <span class="technical-code text-white">SYSTEM_CALIBRATION // STAGE_01</span>
+      </div>
+      <span class="technical-code text-white">4K UHD • 23.976 FPS</span>
+    </div>
+
+    <div class="preloader-center">
+      <div class="label-caps text-primary tracking-widest mb-2">RINSHAN // PORTFOLIO 2025</div>
+      <div id="preloader-counter" class="preloader-counter">0%</div>
+      <div class="preloader-bar-track">
+        <div id="preloader-bar-fill" class="preloader-bar-fill"></div>
+      </div>
+    </div>
+
+    <div class="preloader-footer">
+      <span class="technical-code">RINSHAN • MULTIMEDIA SPECIALIST</span>
+      <span class="technical-code">INITIALIZING NLE ENGINE...</span>
+    </div>
+  </div>
+
+  <!-- 03. SITE HEADER & NAVIGATION -->
+  <header id="site-header" class="site-header">
+    <div class="header-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="header-brand" aria-label="Rinshan Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none" class="h-8 w-auto">
+          <path d="M12 10H28C34.6274 10 40 15.3726 40 22C40 28.6274 34.6274 34 28 34H20V38H12V10ZM20 26H28C30.2091 26 32 24.2091 32 22C32 19.7909 30.2091 18 28 18H20V26Z" fill="#FFFFFF"/>
+          <path d="M28 26L38 38H48L37 25C43 23 46 18 45 12" stroke="#FF4D1F" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="48" cy="14" r="3" fill="#FF4D1F"/>
+          <text x="62" y="27" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#FFFFFF">RINSHAN</text>
+          <text x="63" y="39" font-family="'JetBrains Mono', monospace" font-size="7" font-weight="600" letter-spacing="2.5" fill="#FF4D1F">MULTIMEDIA SPECIALIST</text>
+        </svg>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Status & CTA -->
+      <div class="flex items-center gap-4">
+        <div class="header-status-badge hidden xl:flex">
+          <span class="status-dot-pulse"></span>
+          <span class="technical-code text-secondary-muted">Kerala, India • Open to UAE</span>
+        </div>
+
+        <div class="magnetic-wrap hidden sm:inline-block">
+          <a href="#contact" class="btn-primary">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="nav-mobile-toggle" class="nav-mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <div>
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-list">
+      <a href="#work" class="mobile-nav-item">01 // Work</a>
+      <a href="#services" class="mobile-nav-item">02 // Services</a>
+      <a href="#timeline" class="mobile-nav-item">03 // Timeline</a>
+      <a href="#about" class="mobile-nav-item">04 // About</a>
+      <a href="#contact" class="mobile-nav-item">05 // Contact</a>
+    </div>
+
+    <div class="flex flex-col gap-4 pt-6 border-t border-hairline">
+      <div class="technical-code text-secondary-muted">KERALA, INDIA • OPEN TO WORK IN UAE</div>
+      <a href="#contact" class="btn-primary w-full text-center">Transmit Inquiry</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         04. HERO SECTION WITH INTERACTIVE WEBGL SHADER
+         ===================================================================== -->
+    <section id="hero" class="hero-section">
+      <!-- High-res Visual Backdrop -->
+      <img src="images/project-1.jpg" alt="Atmospheric cinematic background" class="hero-backdrop-img" loading="eager" />
+      
+      <!-- WebGL Fluid Mist & Dust Particles Canvas -->
+      <div class="shader-container">
+        <canvas id="hero-shader-canvas" class="shader-canvas"></canvas>
+      </div>
+
+      <!-- Scrims & Glows -->
+      <div class="hero-vignette"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+
+      <!-- Hero Foreground Elements -->
+      <div class="hero-content-wrap">
+        <!-- Top Status Ribbon -->
+        <div class="hero-top-ribbon">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-card/80 border border-hairline backdrop-blur-md max-w-full">
+            <span class="w-2 h-2 rounded-full bg-primary animate-pulse shrink-0"></span>
+            <span class="technical-code text-secondary text-[11px] sm:text-[12px]">Open to Opportunities in UAE • Kerala, India</span>
+          </div>
+
+          <div class="flex items-center gap-3 sm:gap-4 text-secondary-muted">
+            <span class="technical-code tracking-widest hidden md:inline-block">EXPERIENCE: 3+ YEARS</span>
+            <div class="h-3 w-[1px] bg-surface-high hidden md:block"></div>
+            <span class="technical-code tracking-widest text-primary text-[11px] sm:text-[12px]">6 CORE DISCIPLINES</span>
+          </div>
+        </div>
+
+        <!-- Headline Epicenter (Line by line reveal) -->
+        <div class="hero-headline-wrap">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="label-caps text-primary tracking-[0.2em] sm:tracking-[0.25em]">MULTIMEDIA SPECIALIST // RINSHAN</span>
+            <div class="w-8 sm:w-12 h-[1px] bg-primary/40"></div>
+            <span class="technical-code text-secondary-muted text-[11px]">VIDEO • MOTION • 3D • AI</span>
+          </div>
+
+          <h1 class="hero-headline" aria-label="I Make Motion That Moves People">
+            <div class="hero-line-mask">
+              <span class="hero-headline-line">I MAKE MOTION THAT</span>
+            </div>
+            <div class="hero-line-mask">
+              <span class="hero-headline-line"><span class="gradient-text">MOVES PEOPLE.</span></span>
+            </div>
+          </h1>
+
+          <p class="hero-roles technical-code uppercase tracking-wider text-secondary-muted text-[11px] sm:text-[12px]">
+            Video Editing • Motion Graphics • Graphic Design • AI Video • Videography • Web Development
+          </p>
+
+          <!-- CTAs with Magnetic Pull -->
+          <div class="hero-cta-cluster">
+            <div class="magnetic-wrap">
+              <a href="#work" class="btn-primary">
+                <span>Explore Selected Work</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+              </a>
+            </div>
+
+            <div class="magnetic-wrap">
+              <a href="#timeline" class="btn-ghost">
+                <span>View The Timeline</span>
+                <span class="material-symbols-outlined text-[16px]">tune</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Bottom Bar -->
+        <div class="hero-bottom-ribbon">
+          <div class="hidden sm:flex items-center gap-2 technical-code text-secondary-muted">
+            <span class="text-primary font-bold">TC</span>
+            <span>00:00:00:<span id="hero-tc-ms">18</span></span>
+            <span class="text-surface-highest">/</span>
+            <span>00:03:00:00</span>
+          </div>
+
+          <div class="scroll-indicator-pill">
+            <span class="label-caps text-secondary-muted">Scroll to explore</span>
+            <div class="mouse-scroll-icon">
+              <div class="mouse-scroll-dot"></div>
+            </div>
+          </div>
+
+          <div class="hidden md:flex items-center gap-4 technical-code text-secondary-muted">
+            <span>KERALA // UAE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         05. SELECTED WORK SECTION (4 FEATURED WORKS + LINK TO ALL WORKS)
+         ===================================================================== -->
+    <section id="work" class="section-pad reveal-section">
+      <div class="section-container">
+        <!-- Section Slate Header -->
+        <div class="section-slate-header">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="section-number">01</span>
+              <span class="technical-code text-secondary-muted">/ SELECTED WORK</span>
+            </div>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <span class="technical-code text-secondary-muted hidden md:inline-block">FEATURED REPERTOIRE (4 OF 8)</span>
+            <a href="works.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface-low border border-hairline hover:border-primary/50 text-secondary hover:text-primary transition-all text-xs font-mono font-semibold uppercase tracking-wider">
+              <span>All Works</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asymmetric 12-Column Grid -->
+        <div class="projects-grid">
+          <!-- Project 01: NEO-DUBAI 2088 (Col 8) -->
+          <article class="project-card col-8 reveal-child" data-id="magnus01" tabindex="0">
+            <div class="project-media-box aspect-widescreen">
+              <img src="images/motionvideo.png" alt="NEO-DUBAI 2088 Concept Visual" class="project-thumb" loading="lazy" />
+              <!-- Video Preview on Hover (source populated dynamically on hover) -->
+              <video class="project-video-preview" muted loop playsinline preload="none" data-preview-src="videos/preview-1.mp4"></video>
+              <div class="project-scrim"></div>
+
+              <div class="project-badges">
+                <span class="badge-pill highlight">4K PRORES</span>
+                <span class="badge-pill">AFTER EFFECTS</span>
+                <span class="badge-pill">PREMIERE PRO</span>
+              </div>
+
+              <div class="project-hover-trigger">
+                <div class="play-bubble">
+                  <span class="material-symbols-outlined text-[28px]">play_arrow</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info-bar">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="label-caps text-primary">"COMMERCIAL / MOTION VIDEO</span>
+                  <span class="technical-code text-secondary-muted">• 2026</span>
+                </div>
+                <h3 class="project-title">MAGNUS INNOVATIVE</h3>
+              </div>
+
+              <div class="flex items-center gap-4">
+                <span class="technical-code text-secondary-muted hidden sm:inline-block">02:14 MIN</span>
+                <div class="w-8 h-8 rounded-full bg-surface-high flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: CHRONICLES OF MALABAR (Col 4) -->
+          <article class="project-card col-4 reveal-child" data-id="car01" tabindex="0">
+            <div class="project-media-box aspect-portrait">
+              <img src="images/editing.png" alt="Chronicles of Malabar still" class="project-thumb" loading="lazy" />
+              <!-- Video Preview on Hover -->
+              <video class="project-video-preview" muted loop playsinline preload="none" data-preview-src="videos/preview-2.mp4"></video>
+              <div class="project-scrim"></div>
+
+              <div class="project-badges">
+                <span class="badge-pill highlight">COLOR GRADING</span>
+                <span class="badge-pill">DOCUMENTARY</span>
+              </div>
+
+              <div class="project-hover-trigger">
+                <div class="play-bubble">
+                  <span class="material-symbols-outlined text-[24px]">play_arrow</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info-bar">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="label-caps text-primary">Automotive / MOTION</span>
+                  <span class="technical-code text-secondary-muted">• 2025</span>
+                </div>
+                <h3 class="project-title">Automotive Edit</h3>
+              </div>
+
+              <div class="w-8 h-8 rounded-full bg-surface-high flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: HYPERCHARGE FORMULA (Col 5) -->
+          <article class="project-card col-5 reveal-child" data-id="magnusmotion01" tabindex="0">
+            <div class="project-media-box aspect-portrait">
+              <img src="images/motiongraphics.png" alt="Hypercharge Formula visual" class="project-thumb" loading="lazy" />
+              <!-- Video Preview on Hover -->
+              <video class="project-video-preview" muted loop playsinline preload="none" data-preview-src="videos/preview-3.mp4"></video>
+              <div class="project-scrim"></div>
+
+              <div class="project-badges">
+                <span class="badge-pill highlight">4K / 60 FPS</span>
+                <span class="badge-pill">KINETIC 3D</span>
+              </div>
+
+              <div class="project-hover-trigger">
+                <div class="play-bubble">
+                  <span class="material-symbols-outlined text-[24px]">play_arrow</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info-bar">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="label-caps text-primary">MOTION GRAPHICS</span>
+                  <span class="technical-code text-secondary-muted">• 2026</span>
+                </div>
+                <h3 class="project-title">IPHONE 18 SERIES // RUMERS</h3>
+              </div>
+
+              <div class="w-8 h-8 rounded-full bg-surface-high flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: OBSIDIAN SOUND LABS (Col 7) -->
+          <article class="project-card col-7 reveal-child" data-id="magnus02" tabindex="0">
+            <div class="project-media-box aspect-widescreen">
+              <img src="images/textmotion.png" alt="Obsidian Sound Labs graphic identity" class="project-thumb" loading="lazy" />
+              <!-- Video Preview on Hover -->
+              <video class="project-video-preview" muted loop playsinline preload="none" data-preview-src="videos/preview-4.mp4"></video>
+              <div class="project-scrim"></div>
+
+              <div class="project-badges">
+                <span class="badge-pill highlight">BRAND SYSTEM</span>
+                <span class="badge-pill">KEY ART</span>
+              </div>
+
+              <div class="project-hover-trigger">
+                <div class="play-bubble">
+                  <span class="material-symbols-outlined text-[24px]">visibility</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info-bar">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="label-caps text-primary">text motion / commercial</span>
+                  <span class="technical-code text-secondary-muted">• 2024</span>
+                </div>
+                <h3 class="project-title">iphone 18 pro // iphone 17 pro</h3>
+              </div>
+
+              <div class="flex items-center gap-4">
+                <span class="technical-code text-secondary-muted hidden sm:inline-block">02:14 MIN</span>
+                <div class="w-8 h-8 rounded-full bg-surface-high flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- "VIEW ALL WORKS →" Orange CTA Button -->
+        <div class="flex justify-center mt-12 reveal-child">
+          <div class="magnetic-wrap">
+            <a href="works.html" class="btn-primary group">
+              <span>VIEW ALL WORKS</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         06. TAILORED SERVICES (HOVER EXPANSION ROWS)
+         ===================================================================== -->
+    <section id="services" class="section-pad bg-surface-lowest reveal-section">
+      <div class="section-container">
+        <!-- Section Slate Header -->
+        <div class="section-slate-header">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="section-number">02</span>
+              <span class="technical-code text-secondary-muted">/ CAPABILITIES</span>
+            </div>
+            <h2 class="section-title">Core Services</h2>
+          </div>
+          <span class="technical-code text-secondary-muted hidden md:inline-block">SURGICAL PACING &amp; HIGH PRODUCTION VALUE</span>
+        </div>
+
+        <!-- Expandable Service Rows -->
+        <div class="services-list">
+          <!-- 01: Video Editing -->
+          <div class="service-row reveal-child" tabindex="0">
+            <div class="service-header-line">
+              <div class="service-id-title">
+                <span class="service-num">01</span>
+                <div>
+                  <h3 class="service-title">Video Editing</h3>
+                  <p class="font-body text-secondary-muted text-sm mt-1">High-tempo commercials, documentary assembly, rhythm match-cuts, social reels, and sound design.</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="badge-pill hidden sm:inline-block">PREMIERE PRO</span>
+                <span class="badge-pill hidden sm:inline-block">MEDIA ENCODER</span>
+                <span class="material-symbols-outlined text-primary text-[20px]">chevron_right</span>
+              </div>
+            </div>
+
+            <div class="service-details">
+              <p class="text-secondary-muted text-sm leading-relaxed">
+                Pacing is the heartbeat of visual storytelling. End-to-end editorial execution from dailies organization and multi-track audio cleanup to razor-sharp match cuts, dynamic speed ramps, and high-fidelity output.
+              </p>
+              <div class="service-tags-row">
+                <span class="badge-pill">Rough Cut Assembly</span>
+                <span class="badge-pill">Pacing &amp; Rhythm</span>
+                <span class="badge-pill">Audio Mixing</span>
+                <span class="badge-pill">ProRes &amp; H.265 Master</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02: Motion Graphics -->
+          <div class="service-row reveal-child" tabindex="0">
+            <div class="service-header-line">
+              <div class="service-id-title">
+                <span class="service-num">02</span>
+                <div>
+                  <h3 class="service-title">Motion Graphics</h3>
+                  <p class="font-body text-secondary-muted text-sm mt-1">Kinetic typography, title sequences, 2D/3D brand animations, product promos, and UI visual effects.</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="badge-pill hidden sm:inline-block">AFTER EFFECTS</span>
+                <span class="badge-pill hidden sm:inline-block">KINETIC TYPE</span>
+                <span class="material-symbols-outlined text-primary text-[20px]">chevron_right</span>
+              </div>
+            </div>
+
+            <div class="service-details">
+              <p class="text-secondary-muted text-sm leading-relaxed">
+                High-impact motion design engineered to stop the scroll. Combining fluid easing, custom expressions, brutalist typography, and striking visual hierarchy.
+              </p>
+              <div class="service-tags-row">
+                <span class="badge-pill">Kinetic Typography</span>
+                <span class="badge-pill">Logo Reveals</span>
+                <span class="badge-pill">Lower Thirds</span>
+                <span class="badge-pill">VFX Compositing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03: Graphic Design & Key Art -->
+          <div class="service-row reveal-child" tabindex="0">
+            <div class="service-header-line">
+              <div class="service-id-title">
+                <span class="service-num">03</span>
+                <div>
+                  <h3 class="service-title">Graphic Design</h3>
+                  <p class="font-body text-secondary-muted text-sm mt-1">Brand visual identity, movie slates, marketing collateral, social media banners, and key art design.</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="badge-pill hidden sm:inline-block">PHOTOSHOP</span>
+                <span class="badge-pill hidden sm:inline-block">ILLUSTRATOR</span>
+                <span class="material-symbols-outlined text-primary text-[20px]">chevron_right</span>
+              </div>
+            </div>
+
+            <div class="service-details">
+              <p class="text-secondary-muted text-sm leading-relaxed">
+                Clean architectural layouts and bold editorial design. Delivering vector logos, brand bibles, social templates, and promotional posters ready for both print and digital deployment.
+              </p>
+              <div class="service-tags-row">
+                <span class="badge-pill">Key Art Design</span>
+                <span class="badge-pill">Vector Branding</span>
+                <span class="badge-pill">Typography</span>
+                <span class="badge-pill">Social Creatives</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04: AI Video Generation & Testing -->
+          <div class="service-row reveal-child" tabindex="0">
+            <div class="service-header-line">
+              <div class="service-id-title">
+                <span class="service-num">04</span>
+                <div>
+                  <h3 class="service-title">AI Video &amp; Workflows</h3>
+                  <p class="font-body text-secondary-muted text-sm mt-1">Prompt engineering, generative video pipelines, AI upscaling, stylistic generation, and workflow automation.</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="badge-pill hidden sm:inline-block">MAGNIFIC</span>
+                <span class="badge-pill hidden sm:inline-block">GOOGLE FLOW</span>
+                <span class="material-symbols-outlined text-primary text-[20px]">chevron_right</span>
+              </div>
+            </div>
+
+            <div class="service-details">
+              <p class="text-secondary-muted text-sm leading-relaxed">
+                Active testing and integration of state-of-the-art AI tools (Magnific, Google Flow, Stitch) into production pipelines to accelerate concept generation, texture synthesis, and cinematic video enhancement.
+              </p>
+              <div class="service-tags-row">
+                <span class="badge-pill">Generative Video</span>
+                <span class="badge-pill">AI Upscaling</span>
+                <span class="badge-pill">Texture Synthesis</span>
+                <span class="badge-pill">Workflow Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         07. THE TIMELINE (03 / PROCESS) — PINNED SCROLL-DRIVEN NLE ANIMATION
+         ===================================================================== -->
+    <section id="timeline" class="timeline-section reveal-section">
+      <div class="timeline-pin-container">
+        <!-- Section Slate Header -->
+        <div class="section-slate-header">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="section-number">03</span>
+              <span class="technical-code text-secondary-muted">/ PROCESS</span>
+            </div>
+            <h2 class="section-title">The Timeline</h2>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span class="badge-pill highlight">SCROLL TO SCRUB PLAYHEAD</span>
+            <span class="badge-pill hidden sm:inline-block">6 MULTIMEDIA TRACKS</span>
+          </div>
+        </div>
+
+        <!-- High-tech NLE Interface Window -->
+        <div class="timeline-nle-window" id="nle-window-box">
+          <!-- Toolbar -->
+          <div class="nle-toolbar">
+            <div class="nle-title-block">
+              <div class="nle-window-dots">
+                <div class="nle-dot red"></div>
+                <div class="nle-dot yellow"></div>
+                <div class="nle-dot green"></div>
+              </div>
+              <span class="technical-code text-secondary font-semibold hidden sm:inline-block">RINSHAN_MULTIMEDIA_SUITE_PRO.prproj</span>
+            </div>
+
+            <!-- Dynamic Timecode Counter -->
+            <div class="nle-timecode-display">
+              <span class="label-caps text-secondary-muted mr-1">TC:</span>
+              <span id="timeline-timecode" class="timecode-val font-mono">00:00:00:00</span>
+              <span class="timecode-fps">24 FPS</span>
+            </div>
+
+            <div class="nle-tool-buttons">
+              <button type="button" class="nle-icon-btn" aria-label="Selection Tool" title="Selection Tool"><span class="material-symbols-outlined text-[16px]">near_me</span></button>
+              <button type="button" class="nle-icon-btn" aria-label="Blade Tool" title="Razor Blade"><span class="material-symbols-outlined text-[16px]">content_cut</span></button>
+              <button type="button" class="nle-icon-btn" aria-label="Ripple Edit" title="Ripple Edit"><span class="material-symbols-outlined text-[16px]">sync_alt</span></button>
+              <button type="button" class="nle-icon-btn" aria-label="Zoom Tool" title="Zoom Tool"><span class="material-symbols-outlined text-[16px]">search</span></button>
+            </div>
+          </div>
+
+          <!-- NLE Workspace Area -->
+          <div class="timeline-workspace" id="timeline-workspace">
+            <!-- Left: Track Headers (V1 - V6) -->
+            <div class="timeline-track-headers">
+              <div class="track-header-corner">TRACK / DISCIPLINE</div>
+
+              <!-- Track 1: VIDEO EDITING -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-editing]">V1</span>
+                  <span class="track-name">VIDEO EDITING</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+
+              <!-- Track 2: MOTION GRAPHICS -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-motion]">V2</span>
+                  <span class="track-name">MOTION GRAPHICS</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+
+              <!-- Track 3: GRAPHIC DESIGN -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-design]">V3</span>
+                  <span class="track-name">GRAPHIC DESIGN</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+
+              <!-- Track 4: AI VIDEO -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-ai]">V4</span>
+                  <span class="track-name">AI VIDEO</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+
+              <!-- Track 5: VIDEOGRAPHY -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-video]">V5</span>
+                  <span class="track-name">VIDEOGRAPHY</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+
+              <!-- Track 6: WEB -->
+              <div class="track-header-row">
+                <div class="track-id-badge">
+                  <span class="track-tag text-[--track-web]">V6</span>
+                  <span class="track-name">WEB</span>
+                </div>
+                <div class="track-controls">
+                  <span class="track-btn active">M</span>
+                  <span class="track-btn">S</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Timeline Tracks Viewport -->
+            <div class="timeline-tracks-viewport" id="timeline-tracks-viewport">
+              <!-- Ruler Header -->
+              <div class="timeline-ruler">
+                <div class="ruler-tick" style="left: 0%;"><span>00:00</span></div>
+                <div class="ruler-tick" style="left: 16.66%;"><span>00:30</span></div>
+                <div class="ruler-tick" style="left: 33.33%;"><span>01:00</span></div>
+                <div class="ruler-tick" style="left: 50%;"><span>01:30</span></div>
+                <div class="ruler-tick" style="left: 66.66%;"><span>02:00</span></div>
+                <div class="ruler-tick" style="left: 83.33%;"><span>02:30</span></div>
+                <div class="ruler-tick" style="left: 98%;"><span>03:00</span></div>
+              </div>
+
+              <!-- The Electric Orange Playhead -->
+              <div class="timeline-playhead" id="timeline-playhead">
+                <div class="playhead-handle"></div>
+              </div>
+
+              <!-- Track Lanes with Colored Clips -->
+              <!-- Lane 1: VIDEO EDITING -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-editing" style="left: 4%; width: 38%;" data-trigger-pct="4">
+                  <span class="clip-title">Rough Cut &amp; Assembly.mov</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>PREMIERE PRO</span><span>00:00 - 01:10</span></div>
+                </div>
+                <div class="timeline-clip clip-editing" style="left: 48%; width: 44%;" data-trigger-pct="48">
+                  <span class="clip-title">Audio Foley &amp; Pacing.wav</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>RHYTHM CUTS</span><span>01:25 - 02:45</span></div>
+                </div>
+              </div>
+
+              <!-- Lane 2: MOTION GRAPHICS -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-motion" style="left: 12%; width: 32%;" data-trigger-pct="12">
+                  <span class="clip-title">Kinetic Typography.aep</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>AFTER EFFECTS</span><span>00:20 - 01:15</span></div>
+                </div>
+                <div class="timeline-clip clip-motion" style="left: 56%; width: 38%;" data-trigger-pct="56">
+                  <span class="clip-title">3D Title Intro &amp; VFX.mov</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>PARTICLE VFX</span><span>01:40 - 02:50</span></div>
+                </div>
+              </div>
+
+              <!-- Lane 3: GRAPHIC DESIGN -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-design" style="left: 8%; width: 40%;" data-trigger-pct="8">
+                  <span class="clip-title">Key Art &amp; Style Frames.psd</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>PHOTOSHOP</span><span>00:15 - 01:25</span></div>
+                </div>
+                <div class="timeline-clip clip-design" style="left: 54%; width: 36%;" data-trigger-pct="54">
+                  <span class="clip-title">Vector Brand Identity.ai</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>ILLUSTRATOR</span><span>01:35 - 02:40</span></div>
+                </div>
+              </div>
+
+              <!-- Lane 4: AI VIDEO -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-ai" style="left: 20%; width: 34%;" data-trigger-pct="20">
+                  <span class="clip-title">Magnific Upscale &amp; Enhancer.mp4</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>MAGNIFIC AI</span><span>00:35 - 01:35</span></div>
+                </div>
+                <div class="timeline-clip clip-ai" style="left: 62%; width: 32%;" data-trigger-pct="62">
+                  <span class="clip-title">Google Flow Gen Sequence.mp4</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>AI WORKFLOWS</span><span>01:50 - 02:55</span></div>
+                </div>
+              </div>
+
+              <!-- Lane 5: VIDEOGRAPHY -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-video" style="left: 2%; width: 30%;" data-trigger-pct="2">
+                  <span class="clip-title">Location B-Roll Reel.mp4</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>4K 60FPS</span><span>00:00 - 00:55</span></div>
+                </div>
+                <div class="timeline-clip clip-video" style="left: 40%; width: 42%;" data-trigger-pct="40">
+                  <span class="clip-title">Cinematic Camera Tracking.mov</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>GIMBAL OP</span><span>01:10 - 02:25</span></div>
+                </div>
+              </div>
+
+              <!-- Lane 6: WEB -->
+              <div class="timeline-lane">
+                <div class="timeline-clip clip-web" style="left: 28%; width: 36%;" data-trigger-pct="28">
+                  <span class="clip-title">Interactive Showcase Build.html</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>GSAP &amp; LENIS</span><span>00:50 - 01:55</span></div>
+                </div>
+                <div class="timeline-clip clip-web" style="left: 70%; width: 26%;" data-trigger-pct="70">
+                  <span class="clip-title">Production Web Deployment</span>
+                  <div class="clip-waveform"></div>
+                  <div class="clip-meta"><span>ANTIGRAVITY</span><span>02:05 - 02:55</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         08. ABOUT & BIOGRAPHY SECTION (ACCURATE CV DETAILS & STATS)
+         ===================================================================== -->
+    <section id="about" class="section-pad bg-surface-lowest reveal-section">
+      <div class="section-container">
+        <!-- Section Slate Header -->
+        <div class="section-slate-header">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="section-number">04</span>
+              <span class="technical-code text-secondary-muted">/ PROFILE</span>
+            </div>
+            <h2 class="section-title">The Mind Behind the Motion</h2>
+          </div>
+          <span class="technical-code text-secondary-muted hidden md:inline-block">KERALA, INDIA • OPEN TO WORK IN UAE</span>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Portrait Photo Container -->
+          <div class="portrait-wrapper reveal-child">
+            <img src="images/rinshan.png" alt="Editorial portrait of Rinshan" class="portrait-img" loading="lazy" />
+
+            <!-- Editorial Slate Badge -->
+            <div class="absolute top-4 left-4 px-3 py-1 bg-primary text-black rounded technical-code font-bold uppercase tracking-wider shadow">
+              MULTIMEDIA SPECIALIST
+            </div>
+
+            <div class="absolute bottom-4 inset-x-4 flex items-center justify-between bg-surface-void/90 backdrop-blur-md p-3 rounded border border-hairline">
+              <span class="technical-code text-secondary">RINSHAN • KERALA, INDIA</span>
+              <span class="technical-code text-primary">3+ YEARS EXP</span>
+            </div>
+          </div>
+
+          <!-- Right: Bio Narrative & Stats Grid -->
+          <div class="reveal-child">
+            <h3 class="font-display text-2xl md:text-3xl font-bold uppercase tracking-tight text-secondary mb-4">
+              Multimedia Specialist &amp; Motion Designer from Kerala, India.
+            </h3>
+            <p class="font-body text-secondary-muted text-base leading-relaxed mb-4">
+              I'm Rinshan, a multimedia specialist from Kerala, India with 3+ years of experience in video editing, motion graphics, graphic design, AI video generation, videography and web development. I currently work as a Video Editor cum Motion Designer at Magnus Innovative, where I also test new AI tools and workflows for video production. I'm open to creative opportunities in the UAE.
+            </p>
+            <p class="font-body text-secondary-muted text-sm leading-relaxed mb-6">
+              I combine rhythmic pacing with modern digital workflows, turning creative visions into high-impact visuals that captivate audiences across screens and platforms.
+            </p>
+
+            <!-- Animated Stats Grid (True CV numbers) -->
+            <div class="stats-grid">
+              <div class="stat-box">
+                <div class="stat-number" data-target="3" data-suffix="+">0+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" data-target="6" data-suffix="">0</div>
+                <div class="stat-label">Core Skills</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number" data-target="3" data-suffix="">0</div>
+                <div class="stat-label">Languages</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number text-primary font-display text-2xl font-bold">UAE</div>
+                <div class="stat-label">Open To Work</div>
+              </div>
+            </div>
+
+            <!-- Core Toolkit Chips (Strict 10 tools from CV) -->
+            <div class="mb-6">
+              <span class="block label-caps text-secondary-muted mb-3">Core Toolkit</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge-pill highlight">After Effects</span>
+                <span class="badge-pill highlight">Premiere Pro</span>
+                <span class="badge-pill">Media Encoder</span>
+                <span class="badge-pill">Photoshop</span>
+                <span class="badge-pill">Illustrator</span>
+                <span class="badge-pill highlight">Magnific</span>
+                <span class="badge-pill">Google Flow</span>
+                <span class="badge-pill">Google Stitch</span>
+                <span class="badge-pill">Antigravity</span>
+                <span class="badge-pill">WordPress</span>
+              </div>
+            </div>
+
+            <!-- Languages Line -->
+            <div>
+              <span class="block label-caps text-secondary-muted mb-2">Languages</span>
+              <div class="flex items-center gap-3 text-secondary technical-code">
+                <span>English</span>
+                <span class="text-primary">•</span>
+                <span>Hindi</span>
+                <span class="text-primary">•</span>
+                <span>Malayalam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         09. CLIENTS & SPECIALTY MARQUEE (NO FAKE STUDIOS)
+         ===================================================================== -->
+    <div class="pt-6 pb-2 text-center bg-surface-lowest border-t border-hairline">
+      <span class="label-caps text-secondary-muted tracking-[0.25em]">VIDEO EDITING · MOTION GRAPHICS · GRAPHIC DESIGN</span>
+    </div>
+    <section class="marquee-container" aria-label="Rinshan Multimedia Specialist Marquee">
+      <div class="marquee-content">
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+        <!-- Duplicate for seamless infinite loop -->
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">RINSHAN</span>
+        <span class="text-primary text-xl">●</span>
+        <span class="marquee-item">MULTIMEDIA SPECIALIST</span>
+        <span class="text-primary text-xl">●</span>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10. CONTACT & INITIATE SECTION (TRUE CV DETAILS)
+         ===================================================================== -->
+    <section id="contact" class="section-pad reveal-section">
+      <div class="section-container">
+        <!-- Section Slate Header -->
+        <div class="section-slate-header">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="section-number">05</span>
+              <span class="technical-code text-secondary-muted">/ INITIATE</span>
+            </div>
+            <h2 class="section-title">Let's Build Something Unforgettable.</h2>
+          </div>
+          <span class="technical-code text-secondary-muted hidden md:inline-block">INQUIRY RESPONSE &lt; 24H</span>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Channels & Links -->
+          <div class="flex flex-col gap-6 reveal-child">
+            <div>
+              <h3 class="font-display text-xl font-bold uppercase text-secondary mb-2">Direct Contact</h3>
+              <p class="font-body text-secondary-muted text-sm leading-relaxed">
+                Open to full-time roles, creative contracts, and commercial freelance opportunities. Available in Kerala, India and open to relocation/work in the UAE.
+              </p>
+            </div>
+
+            <!-- Email Card with Copy Trigger -->
+            <div class="contact-card group">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">alternate_email</span>
+                </div>
+                <div>
+                  <span class="label-caps text-secondary-muted">Direct Email</span>
+                  <div class="technical-code text-secondary font-semibold">rinshanrinu20@gmail.com</div>
+                </div>
+              </div>
+              <button id="copy-email-btn" type="button" class="p-2 text-secondary-muted hover:text-primary transition-colors" aria-label="Copy email address" data-copy-email="rinshanrinu20@gmail.com">
+                <span class="material-symbols-outlined text-[20px]">content_copy</span>
+              </button>
+            </div>
+
+            <!-- WhatsApp Direct Card -->
+            <a href="https://wa.me/919061760086" target="_blank" rel="noopener noreferrer" class="contact-card group">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">chat</span>
+                </div>
+                <div>
+                  <span class="label-caps text-secondary-muted">Phone &amp; WhatsApp</span>
+                  <div class="technical-code text-secondary font-semibold">+91 9061760086</div>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary transition-colors text-[20px]">arrow_outward</span>
+            </a>
+
+            <!-- Location Card -->
+            <div class="contact-card group">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">location_on</span>
+                </div>
+                <div>
+                  <span class="label-caps text-secondary-muted">Location / Availability</span>
+                  <div class="technical-code text-secondary font-semibold">Kerala, India • Open to UAE</div>
+                </div>
+              </div>
+              <span class="badge-pill highlight">OPEN TO WORK</span>
+            </div>
+          </div>
+
+          <!-- Right: Sleek Production Inquiry Form -->
+          <div class="bg-surface-card p-6 md:p-8 rounded-lg border border-hairline shadow-2xl reveal-child">
+            <form id="inquiry-form" class="flex flex-col gap-6">
+              <!-- Scope Selection Pills -->
+              <div>
+                <label class="block label-caps text-secondary-muted mb-2">Select Scope of Project</label>
+                <div class="flex flex-wrap gap-2">
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="scope" value="video-editing" checked class="peer sr-only" />
+                    <span class="badge-pill peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Video Editing</span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="scope" value="motion" class="peer sr-only" />
+                    <span class="badge-pill peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Motion Graphics</span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="scope" value="design" class="peer sr-only" />
+                    <span class="badge-pill peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Graphic Design</span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="scope" value="ai-video" class="peer sr-only" />
+                    <span class="badge-pill peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">AI Video</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Two Column Fields -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-name" class="block label-caps text-secondary-muted mb-1">Your Name / Organization</label>
+                  <input type="text" id="form-name" required placeholder="e.g. Sarah Jenkins" class="form-input" />
+                </div>
+                <div>
+                  <label for="form-email" class="block label-caps text-secondary-muted mb-1">Email Address</label>
+                  <input type="email" id="form-email" required placeholder="name@company.com" class="form-input" />
+                </div>
+              </div>
+
+              <!-- Project Type Radio Pills -->
+              <div>
+                <label class="block label-caps text-secondary-muted mb-2">Opportunity Type</label>
+                <div class="grid grid-cols-3 gap-2">
+                  <label class="cursor-pointer text-center">
+                    <input type="radio" name="opp_type" value="full-time" checked class="peer sr-only" />
+                    <span class="block badge-pill w-full py-2 peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Full-Time (UAE/Remote)</span>
+                  </label>
+                  <label class="cursor-pointer text-center">
+                    <input type="radio" name="opp_type" value="contract" class="peer sr-only" />
+                    <span class="block badge-pill w-full py-2 peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Creative Contract</span>
+                  </label>
+                  <label class="cursor-pointer text-center">
+                    <input type="radio" name="opp_type" value="freelance" class="peer sr-only" />
+                    <span class="block badge-pill w-full py-2 peer-checked:bg-primary peer-checked:text-black peer-checked:border-primary transition-all">Commercial Project</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Description Field -->
+              <div>
+                <label for="form-message" class="block label-caps text-secondary-muted mb-1">Project Details or Message</label>
+                <textarea id="form-message" required rows="4" placeholder="Tell me about your team, timeline, and vision..." class="form-input"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="magnetic-wrap">
+                <button type="submit" class="btn-primary w-full">
+                  <span>Send Message</span>
+                  <span class="material-symbols-outlined text-[18px]">send</span>
+                </button>
+              </div>
+
+              <div id="form-status" class="technical-code text-primary hidden text-center mt-2"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         11. DUAL CLOCKS SUB-BAR & FOOTER
+         ===================================================================== -->
+    <div class="w-full py-4 border-t border-b border-hairline bg-surface-lowest">
+      <div class="max-w-[1600px] mx-auto px-4 md:px-16 flex flex-col sm:flex-row items-center justify-between gap-4 technical-code text-secondary-muted">
+        <div class="flex items-center gap-6">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+            <span>KERALA (IST): <strong id="kochi-clock" class="text-secondary font-mono">00:00:00</strong></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            <span>DUBAI (GST): <strong id="dubai-clock" class="text-secondary font-mono">00:00:00</strong></span>
+          </div>
+        </div>
+
+        <button type="button" class="flex items-center gap-1 text-secondary-muted hover:text-primary transition-colors label-caps" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+          <span>Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Site Footer -->
+    <footer class="w-full py-10 bg-surface-void">
+      <div class="max-w-[1600px] mx-auto px-4 md:px-16 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="font-display text-xl font-bold tracking-tight text-secondary">RINSHAN</span>
+          <span class="technical-code text-secondary-muted">© 2025 ALL RIGHTS RESERVED</span>
+        </div>
+
+        <div class="technical-code text-secondary-muted flex items-center gap-6">
+          <span>MULTIMEDIA SPECIALIST</span>
+          <span>VIDEO • MOTION • 3D • AI</span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="works.html" class="label-caps text-secondary-muted hover:text-primary transition-colors">All Works</a>
+          <a href="#contact" class="label-caps text-secondary-muted hover:text-primary transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       12. VIDEO LIGHTBOX MODAL (HTML5 PLAYER & YOUTUBE NOCOOKIE EMBED)
+       ===================================================================== -->
+  <div id="video-modal" class="video-modal" role="dialog" aria-modal="true" aria-label="Video Lightbox Player">
+    <div id="video-modal-inner" class="video-modal-inner">
+      <button id="video-modal-close" class="video-modal-close" type="button" aria-label="Close video player">
+        <span>CLOSE [ESC]</span>
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+
+      <!-- HTML5 Video Player Container -->
+      <div id="html5-player-container" class="custom-html5-player is-paused">
+        <video id="lightbox-video" class="html5-video-el" playsinline preload="none"></video>
+
+        <!-- Big Center Play Button Overlay -->
+        <div id="video-center-play" class="video-center-play-trigger">
+          <div class="center-play-btn">
+            <span class="material-symbols-outlined text-[36px] ml-1">play_arrow</span>
+          </div>
+        </div>
+
+        <!-- Custom Orange Video Controls Bar -->
+        <div class="custom-video-controls">
+          <!-- Progress Scrubber Bar -->
+          <div id="video-scrubber" class="video-progress-scrubber" role="slider" aria-label="Timeline Scrubber">
+            <div id="video-buffered" class="video-progress-buffered"></div>
+            <div id="video-progress-fill" class="video-progress-filled"></div>
+          </div>
+
+          <!-- Bottom Control Buttons Row -->
+          <div class="video-controls-row">
+            <div class="video-controls-left">
+              <button id="video-play-btn" type="button" class="video-ctrl-btn" aria-label="Play/Pause">
+                <span class="material-symbols-outlined text-[22px]">play_arrow</span>
+              </button>
+              <div class="video-time-indicator">
+                <span id="video-curr-time" class="current">00:00</span>
+                <span>/</span>
+                <span id="video-dur-time">00:00</span>
+              </div>
+            </div>
+
+            <div class="video-controls-right">
+              <button id="video-mute-btn" type="button" class="video-ctrl-btn" aria-label="Mute/Unmute">
+                <span class="material-symbols-outlined text-[20px]">volume_up</span>
+              </button>
+              <button id="video-fullscreen-btn" type="button" class="video-ctrl-btn" aria-label="Fullscreen">
+                <span class="material-symbols-outlined text-[20px]">fullscreen</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- YouTube NoCookie Fallback Iframe -->
+      <iframe id="video-modal-frame" class="video-modal-frame hidden" src="" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+      <!-- High-res Lightbox Artwork Display (for image works) -->
+      <img id="lightbox-image" class="lightbox-image hidden" alt="Expanded project artwork" />
+    </div>
+  </div>
+
+  <!-- GSAP, ScrollTrigger & Lenis Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- Main Application Script -->
+  <script src="main.js"></script>
+</body>
+</html>
